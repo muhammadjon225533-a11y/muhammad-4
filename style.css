@@ -1,0 +1,20 @@
+header{
+    text-align: center;
+    background-color:lightblue;
+}
+section.information{
+    text-align: center;
+    background-color:lightgreen;
+    text-color:darkblue;
+    image-align:flex-start;
+}
+section.skills{
+    text-align: center;
+    background-color:lightyellow;
+    image-align:flex-start;
+}
+footer{
+    text-align: center;
+    text-color:green;
+    background-color:lightgray;
+}
